@@ -163,7 +163,7 @@ The application will open in your default browser.
 
 ## 🌐 Live Application
 **Try the interactive RetailScope 3D dashboard here:**
-[Live]
+[https://retailscope-3d-ugzhtksht7rrwvhwvf7tcf.streamlit.app/]
 
 ---
 ## 📁 Repository
